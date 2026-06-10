@@ -1,0 +1,12 @@
+Eggs, 2.98, 12.0, 4.0, 7.0
+Spinach, 6.0, 20.0, 1.0, 5.0
+Shredded cheese, 2.48, 15.0, 1.0, 4.0
+Bacon, 6.99, 16.0, 2.0, 7.0
+Ready to eat meals, 7.99, 1.0, 1.0, 1.0
+Strawberries, 6.99, 30.0, 4.0, 5.0
+Cream cheese, 7.49, 60.0, 1.0, 7.0
+Ketchup, 1.99, 50.0, 1.0, 4.0
+Orange Juice, 4.18, 10.0, 1.0, 7.0
+Frozen pizza, 4.29, 2.0, 1.0, 2.0
+Ground beef, 11.88, 4.0, 1.0, 4.0
+Muffins, 4.99, 4.0, 1.0, 4.0
